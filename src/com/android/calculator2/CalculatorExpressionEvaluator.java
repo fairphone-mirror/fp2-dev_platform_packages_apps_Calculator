@@ -54,7 +54,7 @@ public class CalculatorExpressionEvaluator {
         }
 
         try {
-            if (expr.length() == 0 || Double.valueOf(expr) != null) {
+            if (expr.length() == 0 /*|| Double.valueOf(expr) != null*/) {
                 callback.onEvaluate(expr, null, Calculator.INVALID_RES_ID);
                 return;
             }
